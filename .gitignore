@@ -4,3 +4,6 @@
 # Arquivos temporários gerados pelo Python e Jupyter
 __pycache__/
 .ipynb_checkpoints/
+
+# Metadados criados pelo macOS
+.DS_Store
